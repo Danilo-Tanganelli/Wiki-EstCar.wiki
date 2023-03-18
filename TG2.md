@@ -3,8 +3,7 @@ A primeira etapa da modelagem envolveu a criação de classes que representam as
 Com a criação das classes e seus respectivos atributos, foi possível implementar o padrão "Carrinho de Compras" no sistema. Esse padrão permite que os clientes adicionem produtos a um carrinho de compras e depois façam o checkout, que gera um pedido. Permitindo a implementação de um carrinho na modelagem.
 Também com o padrão "Concerto Objeto" no sistema. Informa uma continuidade de reparo a um produto determinado, dês do ponto de partida do cliente, até a devolução do mesmo. Ou seja, ajudou na conectividade do mecânico dentro da modelagem de negócios.
 
-
-![image](https://user-images.githubusercontent.com/99982421/226102054-d6d5ee1c-5260-447b-be2d-3f8eed2cb723.png)
+![image](https://user-images.githubusercontent.com/99982421/226102099-98ff279e-8d13-4c35-b4b7-45fd4a22780e.png)
 
 Prototype Figma Interativo:
 https://www.figma.com/file/z5fYF4dBGsMixIPjsbeR3A/Untitled?node-id=0%3A1&t=S1cX0la9A8PT3BSp-1
