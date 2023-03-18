@@ -4,7 +4,7 @@ Com a criação das classes e seus respectivos atributos, foi possível implemen
 Também com o padrão "Concerto Objeto" no sistema. Informa uma continuidade de reparo a um produto determinado, dês do ponto de partida do cliente, até a devolução do mesmo. Ou seja, ajudou na conectividade do mecânico dentro da modelagem de negócios.
 
 
-![WhatsApp Image 2023-03-12 at 01 05 18](https://user-images.githubusercontent.com/103859160/224524759-59914190-abe7-463c-b186-43c0bc214c35.jpeg)
+![image](https://user-images.githubusercontent.com/99982421/226102054-d6d5ee1c-5260-447b-be2d-3f8eed2cb723.png)
 
 Prototype Figma Interativo:
 https://www.figma.com/file/z5fYF4dBGsMixIPjsbeR3A/Untitled?node-id=0%3A1&t=S1cX0la9A8PT3BSp-1
