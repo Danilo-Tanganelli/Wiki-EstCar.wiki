@@ -1,4 +1,4 @@
-![image](https://github.com/Danilo-Tanganelli/Wiki-EstCar/assets/103859160/38a44204-74e8-4c21-89ec-297916df1432)
+![image](https://github.com/Danilo-Tanganelli/Wiki-EstCar/assets/103859160/c91ea5cf-65ca-402b-97ec-e63e883a6933)
 
 Descrição do diagrama de componentes
 
