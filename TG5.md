@@ -6,7 +6,6 @@ SGBD –-> GerenciadorVeiculos: Fornece dados sobre os veículos cadastrados no 
 
 SGBD --> Autenticador: Fornece dados sobre os usuários cadastrados no sistema.
 
-Pagamento --> GerenciadorLocacao: Fornece dados sobre a realização do pagamento.
-
 GerenciadorVeiculos --> GerenciadorLocacao: Fornece dados sobre a disponibilidade dos veículos.
 
+Pagamento --> GerenciadorLocacao: Fornece dados sobre a realização do pagamento.
