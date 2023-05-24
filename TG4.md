@@ -1,6 +1,6 @@
-![SOCORRO](https://github.com/Danilo-Tanganelli/Wiki-EstCar/assets/42143717/1803e05b-7538-4675-92d7-1c61e8162a8e)
+![TG4 - Diagrama de sequência](https://github.com/Danilo-Tanganelli/Wiki-EstCar/assets/42143717/a314354a-59c2-45d4-b6ad-b3cff82c54bb)
 
-Aplicações GRASP:
+**Aplicações GRASP**:
 
 No projeto foi utilizado os seguintes princípios básicos de GRASP:
 
