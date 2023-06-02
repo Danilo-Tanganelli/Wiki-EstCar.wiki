@@ -1,4 +1,6 @@
-![TG4 - Diagrama de sequência](https://github.com/Danilo-Tanganelli/Wiki-EstCar/assets/42143717/a314354a-59c2-45d4-b6ad-b3cff82c54bb)
+
+![User Journey Mapping](https://github.com/Danilo-Tanganelli/Wiki-EstCar/assets/42143717/a55080a0-b18c-4575-b48f-d40eb0c4b0c7)
+
 
 **Aplicações GRASP**:
 
